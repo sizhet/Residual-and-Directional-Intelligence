@@ -321,7 +321,7 @@ This paper supplies the representation layer for the following documents:
 - [SPEC-002 — Perspective and Metric Definition Interfaces](../specs/SPEC-002-Perspective-and-Metric-Definition-Interfaces.md): comparison contracts.
 - [EX-001 — Minimal Metric Point and CCC Lab](../examples/EX-001-Minimal-Metric-Point-and-CCC-Lab.md): reproducible minimal example.
 
-The work draws on the SI research directions of LMSI, MSCWEA, CICWE, MES-SI and DGML-IFL. These are conceptual dependencies and research connections, not evidence of empirical validation of RDI. The planned repository links will resolve as the corresponding documents are prepared.
+The work draws on the SI research directions of LMSI, MSCWEA, CICWE, MES-SI and DGML-IFL. These are conceptual dependencies and research connections, not evidence of empirical validation of RDI. 
 
 ## 17. Conclusion
 

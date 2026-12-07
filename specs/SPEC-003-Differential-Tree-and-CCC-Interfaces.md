@@ -268,4 +268,3 @@ A structural discrepancy MAY motivate a candidate branch, a revised CCC method o
 
 **Engineering principle:** Organize differences, compute commonality at qualified scopes, preserve evidence, and evolve structures through validated deltas.
 
-*Release note:* This document specifies proposed contracts. No database, implementation language or distributed engine is selected. Linked downstream assets and the figure are planned repository components; their existence and consistency must be checked during release assembly.

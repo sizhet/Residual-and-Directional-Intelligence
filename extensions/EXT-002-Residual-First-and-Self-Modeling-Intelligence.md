@@ -230,4 +230,4 @@ The central principle is:
 - [Imitation-Based Method Transfer](https://github.com/sizhet/Imitation-Based-Method-Transfer)
 - [Growing Rule and Method Intelligence](https://github.com/sizhet/Growing-Rule-and-Method-Intelligence)
 
-Repository links and planned figure references are supplied for integration; their availability has not been independently checked in this extension.
+Repository links and figure references are supplied for integration; their availability has not been independently checked in this extension.

@@ -186,7 +186,7 @@ MVP-0–2 remain the basic engineering acceptance scope of SPEC-010; E4/E5 super
 
 ## 13. Traceability and relay
 
-The 18 protocols collectively address all 30 canonical claims. Their scopes are deliberately many-to-many. H05–H18 operationalize effectiveness and evolution predictions, while H01–H04 cover contract-level correctness. Extension-local hypotheses retain their original identities and may require more specialized tests. Use [Benchmarks and Evaluation Metrics](BENCHMARKS-AND-EVALUATION-METRICS.md) and [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) for subsequent detailed benchmark definitions and scheduling (planned companion documents).
+The 18 protocols collectively address all 30 canonical claims. Their scopes are deliberately many-to-many. H05–H18 operationalize effectiveness and evolution predictions, while H01–H04 cover contract-level correctness. Extension-local hypotheses retain their original identities and may require more specialized tests. Use [Benchmarks and Evaluation Metrics](BENCHMARKS-AND-EVALUATION-METRICS.md) and [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) for subsequent detailed benchmark definitions and scheduling.
 
 Contributors are invited to reproduce the reference checks, propose stronger baselines, identify invalid assumptions, contribute appropriately licensed independent datasets, and report negative results. Record a challenge against the relevant claim revision rather than silently changing the claim. A successful experiment supports only its registered scope; a failed experiment may challenge the claim, the implementation, the representation or the experimental design. Preserve uncertainty until attribution is qualified.
 

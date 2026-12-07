@@ -300,6 +300,4 @@ Open questions include how to qualify learned metrics, how to preserve structura
 - [SPEC-009 — Evidence Provenance and Execution Contracts](SPEC-009-Evidence-Provenance-and-Execution-Contracts.md)
 - [EXT-006 — Growing Perspectives and SQL View Generation](../extensions/EXT-006-Growing-Perspectives-and-SQL-View-Generation.md)
 
-Some linked assets are planned repository components. This specification does not select a database, programming language or execution engine. Its field names and signatures remain subject to repository-wide interface reconciliation before release.
-
 **Design principle:** Preserve perspective-local meaning, pin metric semantics, and qualify every comparison across representation boundaries.

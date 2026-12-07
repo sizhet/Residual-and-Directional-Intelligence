@@ -266,6 +266,6 @@ Open questions include compact lineage for very large CCC populations, privacy-p
 
 Related: [SI-SQL core](SPEC-008-SI-SQL-API-Core-Specification.md), [Two-Ways CCC](SPEC-007-Two-Ways-CCC-and-Qualification-Interfaces.md), [direction and action](SPEC-006-Directional-Guidance-and-Action-Interfaces.md), [MVP acceptance](SPEC-010-RDI-MVP-Architecture-and-Acceptance-Criteria.md).
 
-**Planned architecture figure:** [Fig-011 — SI-SQL and In-Situ Hybrid Architecture](../figures/Fig-011-SI-SQL-and-In-Situ-Hybrid-Architecture.png).
+**Architecture figure:** [Fig-011 — SI-SQL and In-Situ Hybrid Architecture](../figures/Fig-011-SI-SQL-and-In-Situ-Hybrid-Architecture.png).
 
 **Core principle:** Preserve evidence, pin semantics, record actual execution, qualify intended use, and govern evolution through attributable and reviewable deltas.

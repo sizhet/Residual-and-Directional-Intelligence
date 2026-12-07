@@ -356,4 +356,4 @@ These references provide established comparison concepts, not evidence that the 
 - Aamodt, A., & Plaza, E. (1994). Case-Based Reasoning: Foundational Issues, Methodological Variations, and System Approaches. *AI Communications*, 7(1), 39–59.
 
 ---
-*Research status: proposed architecture and reference algorithms. Implementation, benchmark results, and cross-domain qualification remain future work. Links to planned repository assets are intentionally included for release assembly.*
+*Research status: proposed architecture and reference algorithms. Implementation, benchmark results, and cross-domain qualification remain future work. 

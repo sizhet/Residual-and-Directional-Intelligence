@@ -328,4 +328,3 @@ The central principle is **localize with what is known, preserve what is unknown
 - [EX-002 — Missing Observation and Residual Discovery Lab](../examples/EX-002-Missing-Observation-and-Residual-Discovery-Lab.md)
 - [EX-008 — Multi-Perspective Active Observation Lab](../examples/EX-008-Multi-Perspective-Active-Observation-Lab.md)
 
-Planned repository links and figure references become available as their corresponding assets are generated.

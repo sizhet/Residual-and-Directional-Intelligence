@@ -162,7 +162,7 @@ The references below are selected foundational works, not an exhaustive or curre
 
 ## 13. Internal research connections and relay
 
-RDI builds on the project's own proposed SI research vocabulary, including DGML-IFL, MET, IBMT, GRMI, LMSI, MSCWEA, CICWE, MES-SI and CDE. These are internal research dependencies, not independent external corroboration. Relevant local extensions include EXT-003 (MORR), EXT-004 (distributed CCC), EXT-005 (executable vocabulary), EXT-006 (growing perspectives), EXT-007 (active imitation) and EXT-008 (SIDC). See [Contents](../CONTENTS.md) for the planned document index.
+RDI builds on the project's own proposed SI research vocabulary, including DGML-IFL, MET, IBMT, GRMI, LMSI, MSCWEA, CICWE, MES-SI and CDE. These are internal research dependencies, not independent external corroboration. Relevant local extensions include EXT-003 (MORR), EXT-004 (distributed CCC), EXT-005 (executable vocabulary), EXT-006 (growing perspectives), EXT-007 (active imitation) and EXT-008 (SIDC). See [Contents](../CONTENTS.md) for the document index.
 
 Invite independent researchers to contribute stronger baselines, overlapping prior work, counterexamples, reproducible implementations and domain evaluation datasets. A newly discovered prior method may narrow a novelty claim, supply a better implementation, or become a source for qualified imitation. Record it rather than defend terminology. Maintain comparator revisions, configuration, provenance, licenses and failed runs alongside results.
 

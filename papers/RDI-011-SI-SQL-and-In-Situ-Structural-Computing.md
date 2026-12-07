@@ -311,4 +311,3 @@ The initial goal is a small, working, inspectable substrate for RDI. Broader SID
 - [Language-Mediated Structural Intelligence](https://github.com/sizhet/Language-Mediated-Structural-Intelligence).
 - [Dynamic Growing Method Learning and Iterative Localization](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization).
 
-The background references motivate the design; they do not establish the proposed SI-SQL claims. Planned repository links and figure references are included for assembly of the v0.1.0 release.

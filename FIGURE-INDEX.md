@@ -6,7 +6,7 @@ Target release: v0.1.0 — specification-first research program
 
 ## 1. Purpose and status
 
-This index defines the intended semantics, canonical filenames, placement and review criteria for the fourteen planned figures. Figures are explanatory research assets, not evidence of implementation or empirical effectiveness. Where a diagram conflicts with a specification, the specification governs. The review notes below are candidate release checks, not certification of the current image files.
+This index defines the intended semantics, canonical filenames, placement and review criteria for the fourteen figures. Figures are explanatory research assets, not evidence of implementation or empirical effectiveness. Where a diagram conflicts with a specification, the specification governs. 
 
 ## 2. Canonical figure inventory
 

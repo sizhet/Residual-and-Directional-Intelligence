@@ -73,7 +73,7 @@ The following register preserves the original claim statements. `Research prereq
 
 ## 5. Traceability and challenge register
 
-A traceability reference is a research location, not proof of a claim. The identifiers below refer to the planned repository inventory. For effectiveness hypotheses, the listed baselines are mandatory comparison candidates to refine in the evaluation protocol.
+A traceability reference is a research location, not proof of a claim. The identifiers below refer to the repository inventory. For effectiveness hypotheses, the listed baselines are mandatory comparison candidates to refine in the evaluation protocol.
 
 | Claim | Research trace or evaluation challenge |
 |---|---|
@@ -221,6 +221,6 @@ For later releases, add immutable revision manifests, machine-readable evidence 
 
 Investigate whether explicit claim dependencies reduce review effort, whether residual-addressed evidence retrieval improves falsification coverage, and whether claim organization preserves minority counterexamples better than flat summaries. Compare with a conventional issue tracker or evidence ledger at matched review budgets. These questions are proposed research directions, not additional canonical claim IDs.
 
-Companion documents: [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), [Open Questions](OPEN-QUESTIONS.md), [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md), [Benchmarks and Evaluation Metrics](BENCHMARKS-AND-EVALUATION-METRICS.md), and [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md). Links to later documents are planned until those files are generated.
+Companion documents: [Claims and Evidence](CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](TESTABLE-HYPOTHESES.md), [Open Questions](OPEN-QUESTIONS.md), [Open Residuals and Relay](OPEN-RESIDUALS-AND-RELAY.md), [Benchmarks and Evaluation Metrics](BENCHMARKS-AND-EVALUATION-METRICS.md), and [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md).
 
 **Research principle:** Give claims stable identities, preserve their evidence and counterexamples, distinguish dependency from proof, and evolve the registry through qualified revisions.

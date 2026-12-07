@@ -287,5 +287,3 @@ The next paper, [RDI-008 — Active Observation and Interactive Guidance](RDI-00
 - [SPEC-006 — Directional Guidance and Action Interfaces](../specs/SPEC-006-Directional-Guidance-and-Action-Interfaces.md)
 - [EX-003 — Residual to Direction Transformation Lab](../examples/EX-003-Residual-to-Direction-Transformation-Lab.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
-
-All forward references are planned repository assets. The numerical example is synthetic, the API syntax is illustrative, and the proposed architecture has not yet been empirically validated.

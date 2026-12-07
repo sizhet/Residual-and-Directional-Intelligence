@@ -263,4 +263,3 @@ MapReduce motivates the search for simple, reusable computational primitives, bu
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Dynamic Growing Method Learning and Iterative Localization](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization)
 
-Repository-relative references to planned assets are intentional for the v0.1.0 assembly process. The example is synthetic; no implementation or benchmark results are claimed.

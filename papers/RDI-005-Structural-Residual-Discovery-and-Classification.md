@@ -299,5 +299,3 @@ The six-family taxonomy provides a starting vocabulary rather than a closed onto
 - [RDI-007 — From Residual to Directional Intelligence](RDI-007-From-Residual-to-Directional-Intelligence.md)
 - [SPEC-005 — Structural Residual Object and Interfaces](../specs/SPEC-005-Structural-Residual-Object-and-Interfaces.md)
 - [EX-002 — Missing Observation and Residual Discovery Lab](../examples/EX-002-Missing-Observation-and-Residual-Discovery-Lab.md)
-
-*Forward references identify planned repository assets. Their presence does not imply implementation or empirical validation.*

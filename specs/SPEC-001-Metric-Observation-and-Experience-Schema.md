@@ -138,7 +138,7 @@ A metric point is a perspective-specific representation of an observation. It MA
 
 Each coordinate contains `dimension_id`, `state`, `encoded_value`, and `source_feature_refs`. Derived values MUST be labeled as derived; imputation MUST be explicitly identified and MUST NOT change the underlying observation state. The MVP default excludes imputed coordinates from evidence-based comparison. Coordinates MUST have unique dimension identifiers within a point.
 
-Points from incompatible metric versions MUST NOT be compared without a declared and qualified alignment. A change of normalization parameters creates a new metric definition revision. See [SPEC-002](SPEC-002-Perspective-and-Metric-Definition-Interfaces.md) for the planned perspective contract.
+Points from incompatible metric versions MUST NOT be compared without a declared and qualified alignment. A change of normalization parameters creates a new metric definition revision. See [SPEC-002](SPEC-002-Perspective-and-Metric-Definition-Interfaces.md) for the perspective contract.
 
 ## 9. Comparison contract
 
@@ -281,7 +281,5 @@ The schema SHOULD evolve through explicit versioned proposals and compatibility 
 - [SPEC-009 — Evidence Provenance and Execution Contracts](SPEC-009-Evidence-Provenance-and-Execution-Contracts.md)
 - [SPEC-010 — RDI MVP Architecture and Acceptance Criteria](SPEC-010-RDI-MVP-Architecture-and-Acceptance-Criteria.md)
 - [EX-001 — Minimal Metric Point and CCC Lab](../examples/EX-001-Minimal-Metric-Point-and-CCC-Lab.md)
-
-These links identify planned repository assets. Before release, reconcile the observation-state vocabulary and interface signatures across all papers and specifications. The implementation team must select a physical schema, registry representation and database adapter, then record deviations from this logical contract.
 
 **Design principle:** Preserve the evidence, declare the observation state, version the representation, and qualify the comparison.

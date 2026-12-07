@@ -15,7 +15,7 @@ Illustrative research laboratories cover mineral exploration (AI Geometrics), le
 
 RDI and Market Informetrics (MI-SESI) are complementary application-oriented research programs. Their independently evaluated computing capabilities may support the bottom-up emergence of Structural Intelligence Data Computing (SIDC), rather than assuming a universal infrastructure in advance.
 
-The v0.1.0 release is a specification-first research contribution, not a claim of a fully validated implementation. Its planned research corpus includes fourteen papers, ten computational specifications, ten reference laboratories, eight extensions, eight research and validation documents, and fourteen architecture figures. Synthetic examples illustrate proposed mechanisms; integrated engineering performance and real-world effectiveness remain subjects of future evaluation.
+The v0.1.0 release is a specification-first research contribution, not a claim of a fully validated implementation. Its research corpus includes fourteen papers, ten computational specifications, ten reference laboratories, eight extensions, eight research and validation documents, and fourteen architecture figures. Synthetic examples illustrate proposed mechanisms; integrated engineering performance and real-world effectiveness remain subjects of future evaluation.
 
 Researchers are invited to contribute reproducible experiments, counterexamples, alternative algorithms, domain-specific evidence, and independent implementations through open research relay and collective learning.
 

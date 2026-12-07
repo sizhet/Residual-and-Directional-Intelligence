@@ -317,4 +317,3 @@ Multi-perspective RDI is intended to transform differences between representatio
 - [EX-008 — Multi-Perspective Active Observation Lab](../examples/EX-008-Multi-Perspective-Active-Observation-Lab.md)
 - [EXT-006 — Growing Perspectives and SQL View Generation](../extensions/EXT-006-Growing-Perspectives-and-SQL-View-Generation.md)
 
-Some linked assets are planned components of the v0.1.0 repository and may not yet exist during assembly.

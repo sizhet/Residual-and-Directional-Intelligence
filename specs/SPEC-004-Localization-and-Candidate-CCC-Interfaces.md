@@ -256,4 +256,3 @@ Open questions include safe bounds for variable masks and nonnumerical CCCs, can
 - [SPEC-009 — Evidence Provenance and Execution Contracts](SPEC-009-Evidence-Provenance-and-Execution-Contracts.md)
 - [EX-002 — Missing Observation and Residual Discovery Lab](../examples/EX-002-Missing-Observation-and-Residual-Discovery-Lab.md)
 
-Relative links identify planned repository assets and are subject to release integration checks.

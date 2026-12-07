@@ -160,7 +160,7 @@ A claim is challenged when its stated prediction fails under its declared scope.
 | MVP-3 | Multi-perspective acquisition, conflict handling and budgeted comparison | Autonomous representation growth |
 | MVP-4 | Qualified incremental evolution, retention, rollback and method learning evaluation | General intelligence |
 
-MVP-0 through MVP-2 are the basic planned RDI acceptance scope. MVP-3 and MVP-4 are advanced research. SIDC admission requires additional cross-project evidence; it is not automatically granted by completing RDI.
+MVP-0 through MVP-2 are the basic RDI acceptance scope. MVP-3 and MVP-4 are advanced research. SIDC admission requires additional cross-project evidence; it is not automatically granted by completing RDI.
 
 ## 12. Related work as context, not validation
 
@@ -178,7 +178,7 @@ Case-based reasoning provides established context for retrieval, reuse, testing 
 - [Benchmarks and Evaluation Metrics](BENCHMARKS-AND-EVALUATION-METRICS.md): measurement protocols.
 - [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md): implementation and evidence milestones.
 
-See also [MVP Architecture and Acceptance Criteria](../specs/SPEC-010-RDI-MVP-Architecture-and-Acceptance-Criteria.md). Companion links are planned release paths and require repository-level link checking.
+See also [MVP Architecture and Acceptance Criteria](../specs/SPEC-010-RDI-MVP-Architecture-and-Acceptance-Criteria.md). 
 
 ## 14. Relay invitation
 

@@ -345,6 +345,6 @@ The P0 questions are Q01, Q02, Q04, Q05, Q06, Q08, Q09, Q13 and Q16. These nine 
 
 Contributions are welcome as small, independently reviewable Relay Pieces. A useful contribution identifies a question and revision, states assumptions, supplies a minimal reproducible case, compares against an appropriate baseline, records costs and counterexamples, and proposes a bounded next step. A negative result or a simpler conventional algorithm may be more valuable than a new architectural component.
 
-See [Testable Hypotheses](TESTABLE-HYPOTHESES.md) for experimental protocols and [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md) for comparison families. Planned companion documents are OPEN-RESIDUALS-AND-RELAY.md, BENCHMARKS-AND-EVALUATION-METRICS.md and MVP-VALIDATION-ROADMAP.md. No external literature verification or independent domain experiment is asserted by this question inventory.
+See [Testable Hypotheses](TESTABLE-HYPOTHESES.md) for experimental protocols and [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md) for comparison families. Companion documents are OPEN-RESIDUALS-AND-RELAY.md, BENCHMARKS-AND-EVALUATION-METRICS.md and MVP-VALIDATION-ROADMAP.md. No external literature verification or independent domain experiment is asserted by this question inventory.
 
 **Research principle:** Keep unresolved questions explicit, resolve only what the evidence supports, and let bounded engineering progress coexist with open-ended structural intelligence research.

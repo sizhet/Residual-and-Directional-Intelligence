@@ -291,4 +291,3 @@ The objective is not simply to produce a better answer but to establish a reprod
 - [Dynamic Growing Method Learning and Iterative Localization](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization)
 - [Imitation-Based Method Transfer](https://github.com/sizhet/Imitation-Based-Method-Transfer)
 
-Internal links include planned repository assets. External project links identify conceptual research connections; they are not evidence of empirical validation.

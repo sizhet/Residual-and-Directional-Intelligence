@@ -189,6 +189,6 @@ See [RELAY-INVITATION.md](RELAY-INVITATION.md) and [relay/README.md](relay/READM
 
 ## 12. Release and reading status
 
-This guide describes the intended v0.1.0 specification-first repository. The implementation and empirical validation status must be established by actual evidence, not inferred from the reading paths. Relative links refer to the planned repository layout; verify them after assembling the release. Consult [CHANGELOG.md](CHANGELOG.md), [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE) for release-specific information once finalized.
+This guide describes the intended v0.1.0 specification-first repository. The implementation and empirical validation status must be established by actual evidence, not inferred from the reading paths. Relative links refer to the repository layout; verify them after assembling the release. Consult [CHANGELOG.md](CHANGELOG.md), [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE) for release-specific information once finalized.
 
 **Start small. Discover a meaningful residual. Qualify a direction. Preserve the evidence. Grow only what the evidence supports.**

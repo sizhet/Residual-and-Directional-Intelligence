@@ -302,4 +302,3 @@ The next paper, [RDI-014](RDI-014-From-RDI-to-SIDC-Bottom-Up-Computing-Evolution
 - [Growing Rule and Method Intelligence](https://github.com/sizhet/Growing-Rule-and-Method-Intelligence)
 - [Imitation-Based Method Transfer](https://github.com/sizhet/Imitation-Based-Method-Transfer)
 
-Related repositories are conceptual references; their current release status and contents have not been independently checked for this manuscript. Relative links include planned assets of the RDI v0.1.0 repository.

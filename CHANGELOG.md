@@ -24,8 +24,6 @@ This document records notable changes to the RDI research program, its specifica
 
 ## [0.1.0] — Initial research and specification release
 
-**Release status:** prepared research baseline; publication date and DOI pending confirmation. This entry describes the intended release contents, not a certification that every planned asset or implementation has been independently audited.
-
 ### Added — Research foundations
 
 Fourteen papers establish the candidate RDI computational framework:
@@ -93,7 +91,7 @@ The release preserves proposed claims separately from demonstrated evidence. Syn
 
 ### Added — Navigation and visual assets
 
-The planned repository baseline comprises 80 files:
+The repository baseline comprises 80 files:
 
 | Asset group | Count |
 |---|---:|
@@ -107,7 +105,7 @@ The planned repository baseline comprises 80 files:
 | Implementation and relay entry points | 2 |
 | **Total** | **80** |
 
-Navigation is provided through [README.md](README.md), [START-HERE.md](START-HERE.md), [CONTENTS.md](CONTENTS.md), [GLOSSARY.md](GLOSSARY.md), and [FIGURE-INDEX.md](FIGURE-INDEX.md). The inventory is a planned release manifest, not an independent filesystem audit.
+Navigation is provided through [README.md](README.md), [START-HERE.md](START-HERE.md), [CONTENTS.md](CONTENTS.md), [GLOSSARY.md](GLOSSARY.md), and [FIGURE-INDEX.md](FIGURE-INDEX.md). 
 
 ### Established — Two complementary engineering tracks
 

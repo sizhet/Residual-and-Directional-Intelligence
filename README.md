@@ -183,7 +183,7 @@ SIDC is a prospective bottom-up infrastructure direction, not an established pla
 
 ## 13. Research assets and evidence
 
-| Directory | Planned contents |
+| Directory | Contents |
 |---|---|
 | papers/ | 14 research papers |
 | specs/ | 10 interface and architecture specifications |

@@ -4,11 +4,9 @@
 
 **Target release:** v0.1.0 · Specification-first research program
 
-This inventory describes the planned release layout, not a verified filesystem manifest. Links are relative to the repository root. Examples are reference laboratories, not evidence of completed domain deployment. Start with [START-HERE.md](START-HERE.md) for selective reading.
-
 ## 1. Repository at a glance
 
-| Asset group | Planned files |
+| Asset group | Files count |
 |---|---:|
 | Root documents and metadata | 14 |
 | Papers | 14 |
@@ -26,7 +24,7 @@ This inventory describes the planned release layout, not a verified filesystem m
 |---|---|
 | [README.md](README.md) | Project overview and research positioning. |
 | [START-HERE.md](START-HERE.md) | Goal-oriented reading paths and a minimal example. |
-| [CONTENTS.md](CONTENTS.md) | Complete planned asset inventory (this document). |
+| [CONTENTS.md](CONTENTS.md) | Complete asset inventory (this document). |
 | [GLOSSARY.md](GLOSSARY.md) | Canonical terminology and semantic boundaries. |
 | [FIGURE-INDEX.md](FIGURE-INDEX.md) | Figure placement, interpretation and revision notes. |
 | [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) | Long-term research and engineering opportunities. |
@@ -157,7 +155,5 @@ Figures are explanatory illustrations, not experimental evidence. Before release
 ## 11. Scope and release integrity
 
 MVP-0 through MVP-2 define the basic engineering acceptance scope; MVP-3 and MVP-4 remain advanced research. Track A develops RDI application intelligence; Track B develops SI-SQL infrastructure. RDI and MI-SESI are complementary projects, not a mandatory sequential derivation. SIDC means **Structural Intelligence Data Computing**, a future bottom-up infrastructure research direction. No independent SIDC repository or completed runtime is implied.
-
-Before release, verify exact filenames and case, relative links, figure semantics, license and citation metadata, and the distinction between proposed, reference-demonstrated and independently validated claims. The planned inventory counts zenodo.json once; renaming it to .zenodo.json does not add another asset. Future relay subdirectories are not included in the 80-file baseline.
 
 Keep the inventory synchronized with qualified additions and preserve the identities of existing research assets.

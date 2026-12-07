@@ -138,7 +138,7 @@ The v0.1.0 repository baseline contains 80 files:
 | Root documents, metadata, and implementation/relay entry points | 16 |
 | **Total** | **80** |
 
-See [CONTENTS.md](CONTENTS.md) for the complete inventory. Counts describe the planned baseline and should be reconciled with the actual tagged repository before publication.
+See [CONTENTS.md](CONTENTS.md) for the complete inventory. 
 
 ## 10. Getting Started
 

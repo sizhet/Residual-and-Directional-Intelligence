@@ -226,6 +226,6 @@ Internal entry points: [RDI-012](../papers/RDI-012-LLM-and-SI-Hybrid-Calling-Int
 
 Companion research: [IBMT](https://github.com/sizhet/Imitation-Based-Method-Transfer), [GRMI](https://github.com/sizhet/Growing-Rule-and-Method-Intelligence), [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence). Background context: Pan and Yang, *A Survey on Transfer Learning*, IEEE TKDE, 2010; Gentner, *Structure-Mapping: A Theoretical Framework for Analogy*, Cognitive Science, 1983. These are conceptual connections, not claims of equivalence or priority.
 
-Relay contributors are invited to supply independent target tasks, failed analogies, role-alignment algorithms, executable adapters and reproducible matched-budget comparisons. Preserve source and target revisions, evaluation splits and negative outcomes. The planned figure and repository links should be checked during release integration.
+Relay contributors are invited to supply independent target tasks, failed analogies, role-alignment algorithms, executable adapters and reproducible matched-budget comparisons. Preserve source and target revisions, evaluation splits and negative outcomes. 
 
 **Research principle:** Let residuals address external method experience; imitate structural roles rather than surface forms; adapt under target constraints; qualify before activation; learn from both successful and failed transfers.

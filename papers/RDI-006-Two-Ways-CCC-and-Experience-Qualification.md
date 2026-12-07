@@ -277,5 +277,3 @@ The objective is not to force every observation into existing experience, but to
 - [SPEC-007 — Two-Ways CCC and Qualification Interfaces](../specs/SPEC-007-Two-Ways-CCC-and-Qualification-Interfaces.md)
 - [SPEC-008 — SI-SQL API Core Specification](../specs/SPEC-008-SI-SQL-API-Core-Specification.md)
 - [EX-008 — Multi-Perspective Active Observation Lab](../examples/EX-008-Multi-Perspective-Active-Observation-Lab.md)
-
-*Forward references identify planned repository assets and do not imply implementation or empirical validation.*
