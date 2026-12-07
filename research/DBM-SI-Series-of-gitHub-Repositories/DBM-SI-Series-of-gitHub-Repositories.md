@@ -384,4 +384,7 @@
 105. Market Informetrics — Self-Learning and Evolving Structural Intelligence (MI-SESI) - \
     An Applied Research Program for Growing Method Intelligence in Temporal, Multi-Subject, and Competitive Environments. \
     Repository: https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence    
-    
+
+106. Residual and Directional Intelligence (RDI) - \
+    From Historical Experience to Residual Discovery, Directional Guidance, and In-Situ Structural Computing. \
+    Repository: https://github.com/sizhet/Residual-and-Directional-Intelligence 
