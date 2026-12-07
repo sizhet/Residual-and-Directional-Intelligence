@@ -1,0 +1,24 @@
+Residual and Directional Intelligence (RDI)
+From Historical Experience to Residual Discovery, Directional Guidance, and In-Situ Structural Computing
+
+Version 0.1.0 — Research and Specification Release
+
+How can an intelligence system use historical experience to discover what a new observation has missed, determine what should happen next, and learn which of its own capabilities need to evolve?
+
+Residual and Directional Intelligence (RDI) proposes a structural computing framework addressing these three interconnected questions. Historical observations are represented in perspective-specific metric spaces and organized through differential trees and multi-granularity CCC structures. Partial observations are localized against candidate experience structures, while Two-Ways CCC and explicit qualification support the discovery of missing information, deviations, contradictions, sequence discrepancies, coverage gaps, and potential novelty.
+
+Rather than treating residuals merely as errors to minimize, RDI treats them as potential sources of intelligence. Structured residuals can guide further observation, action, re-localization, or structural evolution. Authorized execution and feedback provide new evidence for evaluating both domain-level decisions and the methods used to reach them. Missing information is distinguished from observed absence, and similarity alone does not establish applicability or causality.
+
+A complementary engineering track proposes SI-SQL, a set of thirteen core structural computing operators, and MORR (Map–Organize–Reduce–Residual), a candidate abstraction for structural data computing. Together they provide a research foundation for in-situ computation and an executable method vocabulary through which large language models and Structural Intelligence (SI) components may compose, execute, qualify, and progressively improve calling paths.
+
+Illustrative research laboratories cover mineral exploration (AI Geometrics), legal evidence analysis, engineering failure analysis, SQL discovery, multi-perspective active observation, and cross-domain method reuse. The framework further explores residual-driven experience and method evolution, active imitation, distributed CCC, growing perspectives, and constrained delta evolution.
+
+RDI and Market Informetrics (MI-SESI) are complementary application-oriented research programs. Their independently evaluated computing capabilities may support the bottom-up emergence of Structural Intelligence Data Computing (SIDC), rather than assuming a universal infrastructure in advance.
+
+The v0.1.0 release is a specification-first research contribution, not a claim of a fully validated implementation. Its planned research corpus includes fourteen papers, ten computational specifications, ten reference laboratories, eight extensions, eight research and validation documents, and fourteen architecture figures. Synthetic examples illustrate proposed mechanisms; integrated engineering performance and real-world effectiveness remain subjects of future evaluation.
+
+Researchers are invited to contribute reproducible experiments, counterexamples, alternative algorithms, domain-specific evidence, and independent implementations through open research relay and collective learning.
+
+Repository: https://github.com/sizhet/Residual-and-Directional-Intelligence
+
+Keywords: Structural Intelligence; Residual Intelligence; Directional Intelligence; Historical Experience; Differential Trees; CCC; Two-Ways CCC; Active Observation; SI-SQL; MORR; In-Situ Computing; Method Learning; Language Scaling; Constrained Delta Evolution; Collective Learning; Structural Intelligence Data Computing.
