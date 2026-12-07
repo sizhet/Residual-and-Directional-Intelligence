@@ -6,6 +6,8 @@ authors:
   - family-names: Tan
     given-names: Sizhe
 version: 0.1.0
+license: Apache-2.0
+date-released: '2026-12-07'
 repository-code: "https://github.com/sizhet/Residual-and-Directional-Intelligence"
 abstract: >-
   Residual and Directional Intelligence (RDI) is a specification-first research
