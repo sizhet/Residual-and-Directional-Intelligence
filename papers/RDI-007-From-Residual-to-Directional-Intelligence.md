@@ -38,7 +38,7 @@ where $O$ is the observation, $\mathcal C$ the candidate experience structures w
 
 The directional computation is a set-valued mapping:
 
-$$\mathcal D=\operatorname{Direct}(X).$$
+$$\mathcal D=\mathrm{Direct}(X).$$
 
 It may return several competing directions, a request for clarification, or an explicit abstention. The residual alone is not sufficient to define this mapping. Identical residuals can require different directions under different objectives, costs, permissions, and causal assumptions.
 
