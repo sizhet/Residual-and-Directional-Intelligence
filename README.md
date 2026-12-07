@@ -2,7 +2,7 @@
 
 **From Historical Experience to Residual Discovery, Directional Guidance, and In-Situ Structural Computing**
 
-**Version:** v0.1.0 — specification-first research release (planned)
+**Version:** v0.1.0 — specification-first research release
 
 ![RDI overview](figures/Fig-001-RDI-Overview.png)
 

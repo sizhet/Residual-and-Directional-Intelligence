@@ -319,4 +319,4 @@ The project couples this application-facing skeleton with a systematic investiga
 
 ---
 
-*Research release note: This overview specifies a proposed framework. Relative repository links and figure references target the planned v0.1.0 repository structure; their target assets are to be generated during repository preparation.*
+*Research release note: This overview specifies a proposed framework. Relative repository links and figure references target the v0.1.0 repository structure; their target assets are to be generated during repository preparation.*

@@ -26,7 +26,7 @@ Use separate dispositions: PROPOSED, SUPPORTED_WITHIN_SCOPE, CHALLENGED, CONFLIC
 
 ## 3. Evidence ledger conventions
 
-The following tables use conservative release dispositions. E0 denotes a design or hypothesis. E1 denotes a bounded analytical argument supplied here. `E2 target` identifies a reference experiment to reproduce and archive; it does not assert that the repository's implementation or historical execution logs have been independently audited. Paper and example identifiers refer to the planned v0.1.0 repository structure. Stable claim IDs below are proposed for reuse in the companion structural claims registry.
+The following tables use conservative release dispositions. E0 denotes a design or hypothesis. E1 denotes a bounded analytical argument supplied here. `E2 target` identifies a reference experiment to reproduce and archive; it does not assert that the repository's implementation or historical execution logs have been independently audited. Paper and example identifiers refer to the v0.1.0 repository structure. Stable claim IDs below are proposed for reuse in the companion structural claims registry.
 
 ## 4. Structural claims
 

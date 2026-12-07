@@ -186,6 +186,6 @@ A useful Relay Piece should identify its claim, evidence, baseline, failure case
 
 Repository connections: [RDI-008](../papers/RDI-008-Active-Observation-and-Interactive-Guidance.md), [RDI-013](../papers/RDI-013-Residual-Driven-Experience-and-Method-Evolution.md), [SPEC-008](../specs/SPEC-008-SI-SQL-API-Core-Specification.md), [EX-008](../examples/EX-008-Multi-Perspective-Active-Observation-Lab.md), [EX-010](../examples/EX-010-Residual-Driven-CCC-Branching-and-Growth-Lab.md).
 
-Planned visual reference: [Fig-008 — Active Observation and Guidance Loop](../figures/Fig-008-Active-Observation-and-Guidance-Loop.png).
+Visual reference: [Fig-008 — Active Observation and Guidance Loop](../figures/Fig-008-Active-Observation-and-Guidance-Loop.png).
 
 **Research principle:** Borrow functions from adaptive behavior, realize them through explicit digital structures, and qualify the resulting methods through independent evidence. Do not confuse functional inspiration with biological explanation.

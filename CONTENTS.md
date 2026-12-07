@@ -116,7 +116,7 @@ This inventory describes the planned release layout, not a verified filesystem m
 
 ## 8. Figures — visual research navigation
 
-| Asset | Primary placement (planned) |
+| Asset | Primary placement |
 |---|---|
 | [Fig-001-RDI-Overview.png](figures/Fig-001-RDI-Overview.png) | RDI-001; README |
 | [Fig-002-Historical-Experience-and-Metric-Spaces.png](figures/Fig-002-Historical-Experience-and-Metric-Spaces.png) | RDI-002 |

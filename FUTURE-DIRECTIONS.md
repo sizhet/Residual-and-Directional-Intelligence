@@ -3,7 +3,7 @@
 ## Residual and Directional Intelligence (RDI)
 
 **From Historical Experience to Residual Discovery, Directional Guidance, and In-Situ Structural Computing**  
-Research roadmap for the planned v0.1.0 specification-first release.
+Research roadmap for the v0.1.0 specification-first release.
 
 ## 1. Research orientation
 

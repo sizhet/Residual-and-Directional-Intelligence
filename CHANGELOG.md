@@ -22,7 +22,7 @@ This document records notable changes to the RDI research program, its specifica
 - Evaluate reuse in at least two independently specified application domains.
 - Preserve counterexamples, failed experiments, and unresolved residuals for subsequent research relays.
 
-## [0.1.0] — Initial research and specification release (planned)
+## [0.1.0] — Initial research and specification release
 
 **Release status:** prepared research baseline; publication date and DOI pending confirmation. This entry describes the intended release contents, not a certification that every planned asset or implementation has been independently audited.
 

@@ -293,4 +293,4 @@ The active observation loop turns historical experience from a passive reference
 - [Dynamic Growing Method Learning and Iterative Localization](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization).
 - [Imitation-Based Method Transfer](https://github.com/sizhet/Imitation-Based-Method-Transfer).
 
-*Repository links refer to the planned v0.1.0 structure. API signatures, numerical examples, and state transitions are illustrative proposals pending specification alignment and implementation validation.*
+*Repository links refer to the v0.1.0 structure. API signatures, numerical examples, and state transitions are illustrative proposals pending specification alignment and implementation validation.*

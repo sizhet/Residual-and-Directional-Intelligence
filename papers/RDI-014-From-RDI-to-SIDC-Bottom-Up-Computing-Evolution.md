@@ -268,4 +268,4 @@ The strategic principle is not to assume generality, but to earn it through appl
 - [Dynamic Growing Method Learning and Iterative Localization](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization).
 - [Language-Mediated Structural Intelligence](https://github.com/sizhet/Language-Mediated-Structural-Intelligence).
 
-The references provide conceptual background; they do not constitute empirical validation of the proposed SIDC architecture. Relative links refer to the planned v0.1.0 repository structure and may remain unresolved during assembly.
+The references provide conceptual background; they do not constitute empirical validation of the proposed SIDC architecture. Relative links refer to the v0.1.0 repository structure and may remain unresolved during assembly.

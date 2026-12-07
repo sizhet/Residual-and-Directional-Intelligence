@@ -125,7 +125,7 @@ SIDC is a bottom-up research direction, not an implemented platform or a prerequ
 
 ## 9. Release Asset Inventory
 
-The planned v0.1.0 repository baseline contains 80 files:
+The v0.1.0 repository baseline contains 80 files:
 
 | Asset category | Count |
 |---|---:|
