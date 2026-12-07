@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this research, its specifications, or reference examples, please cite this repository and identify the version used."
+title: "Residual and Directional Intelligence (RDI): From Historical Experience to Residual Discovery, Directional Guidance, and In-Situ Structural Computing"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: 0.1.0
+repository-code: "https://github.com/sizhet/Residual-and-Directional-Intelligence"
+abstract: >-
+  Residual and Directional Intelligence (RDI) is a specification-first research
+  program investigating how historical experience can be structurally organized
+  to discover missing observations, deviations, contradictions, and other
+  residuals, and to propose qualified directions for further observation,
+  action, localization, and evolution. Its computational framework combines
+  metric observation spaces, differential trees, multi-granularity CCC,
+  two-phase localization, Two-Ways CCC, active observation, and evidence-based
+  qualification. RDI also investigates SI-SQL as an executable method
+  vocabulary, Map-Organize-Reduce-Residual (MORR) computing primitives,
+  LLM-SI hybrid calling paths, and residual-driven structural and method
+  learning. Reference applications include mineral exploration, legal evidence
+  analysis, engineering failure analysis, and SQL discovery. Together with the
+  parallel Market Informetrics research program (MI-SESI), RDI explores a
+  bottom-up route toward Structural Intelligence Data Computing (SIDC).
+  Version 0.1.0 presents research hypotheses, computational specifications,
+  reference examples, and a proposed validation roadmap rather than a fully
+  validated production system.
+keywords:
+  - Structural Intelligence
+  - Residual Intelligence
+  - Directional Intelligence
+  - Historical Experience
+  - Differential Trees
+  - Two-Ways CCC
+  - Two-Phase Localization
+  - Active Observation
+  - SI-SQL
+  - MORR
+  - In-Situ Structural Computing
+  - Method Learning
+  - Constrained Delta Evolution
+  - AI Geometrics
+  - Collective Learning
+  - Structural Intelligence Data Computing
