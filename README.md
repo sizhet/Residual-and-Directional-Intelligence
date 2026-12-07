@@ -220,4 +220,11 @@ Use [CITATION.cff](CITATION.cff) for citation metadata and [LICENSE](LICENSE) fo
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Discover what is missing. Qualify what should happen next. Learn what the intelligence system itself needs to become.**
