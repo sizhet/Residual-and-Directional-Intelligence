@@ -218,6 +218,8 @@ See [RELAY-INVITATION](RELAY-INVITATION.md), [FUTURE-DIRECTIONS](FUTURE-DIRECTIO
 
 Use [CITATION.cff](CITATION.cff) for citation metadata and [LICENSE](LICENSE) for licensing terms. Cite the archived version and its DOI once assigned. No DOI is asserted in this draft. See [CHANGELOG](CHANGELOG.md) and [release notes](GitHub-Release-Notes-v0.1.0.md) for release history and scope.
 
+DOI: 10.5281/zenodo.24963789
+
 ---
 
 ## 📚 DBM-SI Series Navigation
